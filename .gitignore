@@ -1,0 +1,43 @@
+# ---- Dataset, models & reports (never commit data or weights) ----
+ml/dataset/*
+!ml/dataset/README.md
+ml/models/*
+!ml/models/.gitkeep
+ml/reports/*.log
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# ---- Backend runtime data (private user data) ----
+backend/*.db
+backend/*.db-journal
+backend/uploads/
+backend/app/assets/*.tflite
+backend/app/assets/*.part
+
+# ---- Frontend ----
+frontend/node_modules/
+frontend/dist/
+frontend/public/mediapipe/
+frontend/*.tsbuildinfo
+frontend/tsconfig.tsbuildinfo
+
+# ---- Secrets & env ----
+.env
+.env.*
+!.env.example
+**/.env
+!**/.env.example
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

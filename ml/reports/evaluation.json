@@ -1,0 +1,124 @@
+{
+  "engine": "onnxruntime",
+  "test_images": 7178,
+  "accuracy": 0.6251,
+  "macro_f1": 0.5844,
+  "per_class": {
+    "angry": {
+      "precision": 0.5137,
+      "recall": 0.6253,
+      "f1-score": 0.564,
+      "support": 958.0
+    },
+    "disgust": {
+      "precision": 0.6061,
+      "recall": 0.3604,
+      "f1-score": 0.452,
+      "support": 111.0
+    },
+    "fear": {
+      "precision": 0.4659,
+      "recall": 0.3604,
+      "f1-score": 0.4064,
+      "support": 1024.0
+    },
+    "happy": {
+      "precision": 0.841,
+      "recall": 0.8495,
+      "f1-score": 0.8452,
+      "support": 1774.0
+    },
+    "neutral": {
+      "precision": 0.5602,
+      "recall": 0.6602,
+      "f1-score": 0.6061,
+      "support": 1233.0
+    },
+    "sad": {
+      "precision": 0.4962,
+      "recall": 0.4747,
+      "f1-score": 0.4852,
+      "support": 1247.0
+    },
+    "surprise": {
+      "precision": 0.7905,
+      "recall": 0.6811,
+      "f1-score": 0.7317,
+      "support": 831.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      599,
+      9,
+      68,
+      31,
+      108,
+      132,
+      11
+    ],
+    [
+      42,
+      40,
+      10,
+      2,
+      4,
+      12,
+      1
+    ],
+    [
+      180,
+      5,
+      369,
+      41,
+      132,
+      221,
+      76
+    ],
+    [
+      78,
+      2,
+      34,
+      1507,
+      86,
+      37,
+      30
+    ],
+    [
+      71,
+      3,
+      51,
+      86,
+      814,
+      188,
+      20
+    ],
+    [
+      143,
+      7,
+      128,
+      78,
+      287,
+      592,
+      12
+    ],
+    [
+      53,
+      0,
+      132,
+      47,
+      22,
+      11,
+      566
+    ]
+  ],
+  "classes": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ]
+}

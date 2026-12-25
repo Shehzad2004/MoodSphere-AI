@@ -1,0 +1,227 @@
+{
+  "_disclaimer": "General wellbeing ideas only. They are not medical or psychological advice or treatment.",
+  "happy": {
+    "label": "Happy",
+    "headline": "You're glowing — let's make the most of it",
+    "summary": "Positive energy is a great moment to create, connect and build momentum.",
+    "categories": {
+      "music": [
+        {"title": "Upbeat pop & funk", "description": "Keep the good vibe going with energetic, feel-good tracks.", "query": "feel good upbeat pop funk playlist"},
+        {"title": "Dance & house mix", "description": "Perfect if you want to move or power through chores.", "query": "happy dance house mix"},
+        {"title": "Sing-along classics", "description": "Songs everyone knows — great to share with friends.", "query": "sing along classic hits playlist"}
+      ],
+      "activities": [
+        {"title": "Share the good news", "description": "Call or message a friend and tell them what's going well.", "duration": "5 min"},
+        {"title": "Start a creative mini-project", "description": "Sketch, write, cook or build something just for fun.", "duration": "30 min"},
+        {"title": "Capture the moment", "description": "Take a photo or write a few lines about what made you smile.", "duration": "5 min"}
+      ],
+      "wellness": [
+        {"title": "Gratitude list", "description": "Write down three things you're grateful for today — it helps positive moments stick.", "duration": "3 min"},
+        {"title": "Take it outside", "description": "A walk in daylight pairs well with a good mood.", "duration": "15 min"},
+        {"title": "Hydrate & stretch", "description": "A glass of water and a quick stretch keep the energy steady.", "duration": "2 min"}
+      ],
+      "productivity": [
+        {"title": "Tackle a hard task", "description": "Good moods are ideal for problems you've been postponing.", "duration": "45 min"},
+        {"title": "Brainstorm freely", "description": "Jot down ideas without judging them — positive states boost creativity.", "duration": "15 min"},
+        {"title": "Help a teammate", "description": "Offer a hand on something they're stuck on.", "duration": "20 min"}
+      ],
+      "motivation": [
+        "Joy shared is joy doubled — pass it on.",
+        "Notice what made today good. You can come back to it.",
+        "Momentum is a gift. Use it on something that matters to you."
+      ]
+    }
+  },
+  "sad": {
+    "label": "Sad",
+    "headline": "Be gentle with yourself today",
+    "summary": "Low moments are part of being human. Small, kind steps can help.",
+    "categories": {
+      "music": [
+        {"title": "Calm acoustic", "description": "Soft, warm music that doesn't demand anything from you.", "query": "calm acoustic relaxing playlist"},
+        {"title": "Lo-fi & rain sounds", "description": "Gentle background sound to settle your thoughts.", "query": "lofi rain relaxing"},
+        {"title": "Gradually uplifting", "description": "Start slow and let the playlist lift you step by step.", "query": "gently uplifting songs playlist"}
+      ],
+      "activities": [
+        {"title": "Short walk", "description": "Ten minutes outside — fresh air and movement can shift how you feel.", "duration": "10 min"},
+        {"title": "Talk to someone you trust", "description": "A friend, family member or someone close. You don't have to explain everything.", "duration": "15 min"},
+        {"title": "Comfort routine", "description": "A warm drink, a cozy spot, a favourite show or book.", "duration": "30 min"}
+      ],
+      "wellness": [
+        {"title": "5-minute mindfulness", "description": "Sit comfortably, breathe slowly and notice your breath without judging.", "duration": "5 min"},
+        {"title": "Write it down", "description": "Putting feelings into words on paper can make them feel lighter.", "duration": "10 min"},
+        {"title": "Basic care check", "description": "Have you eaten, had water and rested? Start there.", "duration": "5 min"}
+      ],
+      "productivity": [
+        {"title": "One small win", "description": "Pick the tiniest task on your list and finish just that.", "duration": "10 min"},
+        {"title": "Lower the bar", "description": "Aim for 'done' instead of 'perfect' today.", "duration": "—"},
+        {"title": "Tidy one corner", "description": "A small, visible change in your space can feel good.", "duration": "10 min"}
+      ],
+      "motivation": [
+        "It's okay to not be okay. This feeling will not last forever.",
+        "Small steps still count as progress.",
+        "You deserve the same kindness you'd give a friend."
+      ]
+    }
+  },
+  "angry": {
+    "label": "Angry",
+    "headline": "Let's cool things down",
+    "summary": "Anger carries a lot of energy. Pausing first helps you choose what to do with it.",
+    "categories": {
+      "music": [
+        {"title": "Slow ambient", "description": "Calm, slow-tempo sounds to bring your heart rate down.", "query": "slow ambient calming music"},
+        {"title": "Nature sounds", "description": "Ocean waves, forest or rain to reset your senses.", "query": "ocean waves nature sounds"},
+        {"title": "Energy release", "description": "If you'd rather burn it off, a workout mix can help channel it.", "query": "high energy workout mix"}
+      ],
+      "activities": [
+        {"title": "Step away", "description": "Leave the situation for a few minutes before responding.", "duration": "5 min"},
+        {"title": "Move your body", "description": "Brisk walk, push-ups or stairs — physical activity releases tension.", "duration": "10 min"},
+        {"title": "Draft, don't send", "description": "Write what you want to say, then wait before sending anything.", "duration": "10 min"}
+      ],
+      "wellness": [
+        {"title": "Box breathing", "description": "Inhale 4s, hold 4s, exhale 4s, hold 4s. Repeat 4 times.", "duration": "2 min"},
+        {"title": "Cold water", "description": "Splash cold water on your face or hold a cold drink.", "duration": "1 min"},
+        {"title": "Name it", "description": "Say what you feel and why: 'I'm angry because…'. Naming it can reduce its intensity.", "duration": "2 min"}
+      ],
+      "productivity": [
+        {"title": "Pause big decisions", "description": "Postpone important replies or decisions until you feel calmer.", "duration": "—"},
+        {"title": "Switch to a routine task", "description": "Do something simple and mechanical for a while.", "duration": "20 min"},
+        {"title": "Problem, not person", "description": "Write down the actual problem and one thing you can control.", "duration": "10 min"}
+      ],
+      "motivation": [
+        "Pause. Breathe. Then choose.",
+        "Your calm is your power.",
+        "You can feel angry and still respond wisely."
+      ]
+    }
+  },
+  "fear": {
+    "label": "Fear",
+    "headline": "You're safe in this moment",
+    "summary": "Grounding and slow breathing can help when things feel uncertain or tense.",
+    "categories": {
+      "music": [
+        {"title": "Soft piano", "description": "Gentle, predictable melodies that help you settle.", "query": "soft piano calm"},
+        {"title": "Guided calm", "description": "Calm voice-guided relaxation tracks.", "query": "guided relaxation for anxiety"},
+        {"title": "Binaural ambient", "description": "Slow, spacious soundscapes for focusing on your breath.", "query": "calm ambient soundscape"}
+      ],
+      "activities": [
+        {"title": "5-4-3-2-1 grounding", "description": "Name 5 things you see, 4 you can touch, 3 you hear, 2 you smell, 1 you taste.", "duration": "3 min"},
+        {"title": "Reach out", "description": "Message or call someone you trust and let them know how you feel.", "duration": "10 min"},
+        {"title": "Familiar comfort", "description": "Do something familiar and safe: a favourite show, tea, a blanket.", "duration": "20 min"}
+      ],
+      "wellness": [
+        {"title": "Slow exhale breathing", "description": "Breathe in for 4 seconds, out for 6–8 seconds. Longer exhales calm the body.", "duration": "3 min"},
+        {"title": "Identify the worry", "description": "Write down what's making you uncomfortable and what's actually in your control.", "duration": "10 min"},
+        {"title": "Relax your shoulders", "description": "Tense your shoulders for 5 seconds, then release. Repeat 3 times.", "duration": "1 min"}
+      ],
+      "productivity": [
+        {"title": "Break it down", "description": "Split what's worrying you into one small next step.", "duration": "10 min"},
+        {"title": "Prepare, don't predict", "description": "Plan for what you can prepare instead of imagining every outcome.", "duration": "15 min"},
+        {"title": "Limit inputs", "description": "Take a short break from news or notifications.", "duration": "30 min"}
+      ],
+      "motivation": [
+        "Courage isn't the absence of fear — it's taking one small step anyway.",
+        "Right now, in this breath, you are okay.",
+        "You've handled hard things before."
+      ]
+    }
+  },
+  "surprise": {
+    "label": "Surprise",
+    "headline": "Something caught your attention!",
+    "summary": "Surprise can be exciting or unsettling. A moment of reflection helps you make sense of it.",
+    "categories": {
+      "music": [
+        {"title": "Discover something new", "description": "Try a genre you've never listened to before.", "query": "discover new music genres playlist"},
+        {"title": "Cinematic soundtracks", "description": "Big, dramatic scores to match the moment.", "query": "epic cinematic soundtrack mix"},
+        {"title": "Chill electronic", "description": "Curious, flowing beats for thinking.", "query": "chill electronic focus"}
+      ],
+      "activities": [
+        {"title": "Reflect on what happened", "description": "Take a minute to think about what surprised you and how you feel about it.", "duration": "5 min"},
+        {"title": "Write your thoughts", "description": "Jot down first impressions while they're fresh.", "duration": "5 min"},
+        {"title": "Explore something creative", "description": "Use the spark of curiosity: learn, draw or try something new.", "duration": "20 min"}
+      ],
+      "wellness": [
+        {"title": "Settle with three breaths", "description": "Three slow breaths help your body catch up with the moment.", "duration": "1 min"},
+        {"title": "Check in", "description": "Ask yourself: is this a good surprise, a bad one, or not sure yet?", "duration": "2 min"},
+        {"title": "Share it", "description": "Tell someone — talking helps process unexpected news.", "duration": "10 min"}
+      ],
+      "productivity": [
+        {"title": "Capture new ideas", "description": "Surprises often bring fresh perspectives. Write them down.", "duration": "10 min"},
+        {"title": "Adjust the plan", "description": "If something changed, update your to-do list calmly.", "duration": "10 min"},
+        {"title": "Ask a question", "description": "Curiosity is useful — research what surprised you.", "duration": "15 min"}
+      ],
+      "motivation": [
+        "Life's unexpected moments often lead somewhere interesting.",
+        "Stay curious.",
+        "Not every surprise needs an immediate answer."
+      ]
+    }
+  },
+  "disgust": {
+    "label": "Disgust",
+    "headline": "Time for a reset",
+    "summary": "Something may have put you off. A change of scene or activity can clear your head.",
+    "categories": {
+      "music": [
+        {"title": "Fresh & bright", "description": "Clean, light music to reset your mood.", "query": "fresh bright morning playlist"},
+        {"title": "Jazz café", "description": "Relaxed jazz for a calmer atmosphere.", "query": "relaxing jazz cafe"},
+        {"title": "Nature ambience", "description": "Birdsong and streams for a mental refresh.", "query": "forest birdsong stream ambience"}
+      ],
+      "activities": [
+        {"title": "Change your environment", "description": "Move to a different room, open a window or step outside.", "duration": "5 min"},
+        {"title": "Take a short break", "description": "Step away from whatever caused the reaction.", "duration": "10 min"},
+        {"title": "Do something pleasant", "description": "A favourite snack, a funny video or a hobby you enjoy.", "duration": "15 min"}
+      ],
+      "wellness": [
+        {"title": "Fresh air", "description": "Open a window or go outside and take a few deep breaths.", "duration": "3 min"},
+        {"title": "Refresh your senses", "description": "Wash your hands and face, or make a fresh cup of tea.", "duration": "5 min"},
+        {"title": "Relaxing activity", "description": "Stretching, a shower or a few minutes of quiet time.", "duration": "10 min"}
+      ],
+      "productivity": [
+        {"title": "Switch tasks", "description": "Move to something unrelated for a while.", "duration": "20 min"},
+        {"title": "Clear your space", "description": "A tidy desk can make your environment feel better.", "duration": "10 min"},
+        {"title": "Set a boundary", "description": "If something keeps bothering you, decide what you'll do differently.", "duration": "10 min"}
+      ],
+      "motivation": [
+        "A fresh start can begin with one breath of fresh air.",
+        "You can step away from what doesn't feel right.",
+        "Reset, refocus, restart."
+      ]
+    }
+  },
+  "neutral": {
+    "label": "Neutral",
+    "headline": "Calm and steady",
+    "summary": "A balanced state is a great base for focus, learning and trying something new.",
+    "categories": {
+      "music": [
+        {"title": "Your favourites", "description": "Put on music you already love.", "query": "my favourite songs mix"},
+        {"title": "Deep focus", "description": "Instrumental tracks for concentration.", "query": "deep focus instrumental"},
+        {"title": "Fresh discoveries", "description": "Let a discovery playlist surprise you.", "query": "new music discovery mix"}
+      ],
+      "activities": [
+        {"title": "Explore a new activity", "description": "Try a short tutorial, a new recipe or a new route for a walk.", "duration": "20 min"},
+        {"title": "Learn something", "description": "Watch a short documentary or read an article on a new topic.", "duration": "15 min"},
+        {"title": "Plan something fun", "description": "Schedule something to look forward to this week.", "duration": "10 min"}
+      ],
+      "wellness": [
+        {"title": "Mindful break", "description": "Pause for a few minutes and notice how you feel, without judging.", "duration": "5 min"},
+        {"title": "Posture check", "description": "Roll your shoulders, relax your jaw, sit up comfortably.", "duration": "1 min"},
+        {"title": "Move a little", "description": "Stand up and stretch or walk for a few minutes.", "duration": "5 min"}
+      ],
+      "productivity": [
+        {"title": "Deep-work block", "description": "Neutral moods are ideal for focused work. Try 25 minutes without distractions.", "duration": "25 min"},
+        {"title": "Review your goals", "description": "Check in on what you want to achieve this week.", "duration": "10 min"},
+        {"title": "Clear small tasks", "description": "Knock out quick emails and errands.", "duration": "15 min"}
+      ],
+      "motivation": [
+        "Steady progress beats bursts of effort.",
+        "A calm mind is a great place to start.",
+        "Today is a good day to try something new."
+      ]
+    }
+  }
+}

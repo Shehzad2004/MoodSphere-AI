@@ -1,0 +1,9 @@
+# Training / evaluation dependencies (only needed to (re)train the model)
+tensorflow>=2.16          # on Linux you can use tensorflow-cpu instead; on Apple Silicon: tensorflow + tensorflow-metal
+tf2onnx>=1.16             # exports the trained model to ONNX for the backend
+onnxruntime>=1.18
+scikit-learn>=1.4
+matplotlib>=3.8
+numpy>=1.26
+pillow>=10.4
+opencv-python-headless>=4.9,<5
