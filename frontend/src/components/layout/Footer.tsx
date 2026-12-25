@@ -72,7 +72,7 @@ export function Footer() {
             © {new Date().getFullYear()} MoodSphere AI. Results are estimated facial expressions, not medical or
             psychological assessments.
           </p>
-          <a href="https://github.com/Shehzad2004/MoodSphere_AI" target="_blank" rel="noreferrer" className="flex items-center gap-1.5 hover:text-slate-300">
+          <a href="https://github.com/Shehzad2004/MoodSphere-AI" target="_blank" rel="noreferrer" className="flex items-center gap-1.5 hover:text-slate-300">
             <Github className="h-4 w-4" /> Source on GitHub
           </a>
         </div>

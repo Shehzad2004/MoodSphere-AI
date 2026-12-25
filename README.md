@@ -121,8 +121,8 @@ moodsphere-ai/
 
 ### 1. Get the code
 ```bash
-git clone https://github.com/Shehzad2004/MoodSphere_AI.git
-cd MoodSphere_AI
+git clone https://github.com/Shehzad2004/MoodSphere-AI.git
+cd MoodSphere-AI
 ```
 
 ### 2. Add the dataset and the model
